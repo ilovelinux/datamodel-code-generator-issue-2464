@@ -1,0 +1,8 @@
+{
+  "$defs": {
+    "forwardingArray": {"$ref": "commons.json#/$defs/customArray"}
+  },
+  "$id": "https://example.com/forwarding.json",
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "forwarding"
+}

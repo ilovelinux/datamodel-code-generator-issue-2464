@@ -1,0 +1,8 @@
+{
+  "$defs": {
+    "customArray": { "type": "array" }
+  },
+  "$id": "https://example.com/commons.json",
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "commons"
+}
