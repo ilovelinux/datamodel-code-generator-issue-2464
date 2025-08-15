@@ -1,4 +1,4 @@
-## [datamodel-code-generator](https://github.com/koxudaxi/datamodel-code-generator/) reproducible example for [issue #2464](https://github.com/koxudaxi/datamodel-code-generator/issues/2464)
+## [datamodel-code-generator](https://github.com/koxudaxi/datamodel-code-generator/) reproducible example for [issue #2464](https://github.com/koxudaxi/datamodel-code-generator/issues/2464) and [issue #1466](ilovelinux/datamodel-code-generator-issue-2460)
 
 |Inputs|Outputs|
 |-|-|
